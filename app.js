@@ -470,7 +470,7 @@
 
     const banner = passedAll
       ? '<div class="auditor-banner pass">Cleared · 8/8 parts</div><div class="auditor-sub">Sent to Analyst &amp; Executor</div>'
-      : '<div class="auditor-banner fail">Rejected · ' + esc(failedLayer ? failedLayer.value : 'failed') + '</div><div class="auditor-sub">Grok Bot won't buy ' + esc(sym) + '</div>';
+      : '<div class="auditor-banner fail">Rejected · ' + esc(failedLayer ? failedLayer.value : 'failed') + '</div><div class="auditor-sub">Grok Bot won\u2019t buy ' + esc(sym) + '</div>';
 
     const enabled = appState.state ? appState.state.auditor_enabled !== false : true;
     const coinUrl = src.coin_url || (appState.state && appState.state.signup_url) || 'https://fomo.family';
